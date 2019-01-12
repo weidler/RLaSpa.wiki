@@ -14,6 +14,18 @@ More info [here](https://doc.itc.rwth-aachen.de/display/CC/Login+via+ssh)
 `cd RLaSpa` and `git pull`
 
 ## Submit Jobs
-TBC
-
 General info [here](https://doc.itc.rwth-aachen.de/display/CC/Submitting+a+job#Submittingajob-JobSubmission)
+
+Submit a job with: `bsub < PATH_TO_JOB_SCRIPT`
+
+### Test on the `login-g` node
+First let the job run for 5 minutes on the login node.
+`ssh login-g`
+
+### Submit to Production Node
+`ssh cluster`
+
+## After Submitting Jobs
+Monitor jobs with: `bjobs`
+
+Kill a job with: `bkill [job_ID]`
