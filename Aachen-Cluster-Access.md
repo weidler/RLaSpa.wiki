@@ -23,6 +23,11 @@ After submitting, there is the following output:
 
 > Job <ID> is submitted to queue <ih>.
 
+### Job Script
+See `/scripts` folder for the job scripts.
+
+Important is the section `#BSUB -W 00:03` to control the max running time of the job.
+
 ### Test on the `login-g` node
 First let the job run for 5 minutes on the login node.
 `ssh login-g`
