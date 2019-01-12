@@ -15,3 +15,5 @@ More info [here](https://doc.itc.rwth-aachen.de/display/CC/Login+via+ssh)
 
 ## Submit Jobs
 TBC
+
+General info [here](https://doc.itc.rwth-aachen.de/display/CC/Submitting+a+job#Submittingajob-JobSubmission)
