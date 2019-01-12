@@ -1,5 +1,5 @@
 Here we can plan experiments and gather their results.
-Tasks that we consider:
+The tasks that we consider (all have the dimension 30x30 pixel):
 * Evasion
 * Race
 * VisualObstaclePathing
