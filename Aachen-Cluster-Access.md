@@ -18,6 +18,11 @@ General info [here](https://doc.itc.rwth-aachen.de/display/CC/Submitting+a+job#S
 
 Submit a job with: `bsub < PATH_TO_JOB_SCRIPT`
 
+After submitting, there is the following output:
+> Info: Usergroup set to "p_um_dke" due to given project name "um_dke".
+
+> Job <ID> is submitted to queue <ih>.
+
 ### Test on the `login-g` node
 First let the job run for 5 minutes on the login node.
 `ssh login-g`
