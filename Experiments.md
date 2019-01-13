@@ -10,3 +10,4 @@ The tasks that we consider (all have the dimension 30x30 pixel):
 |1| Evasion | CerberusPixel (n_hidden=30) |  DoubleDQN (eps_decay=2000) | 1000  | 356 | Kevin | [x] | [x] | 5min |
 |2| Evasion | Flatten | DoubleDQN (eps_decay=2000) | 10000 | 448 | Kevin  | [x]  | [x] | 123min  |
 |3| Evasion | CerberusPixel (n_hidden=30) |  DoubleDQN (eps_decay=2000) | 10000  | 362 | Kevin | [x] | [x] | 68min |
+|4| Evasion | Flatten |  DoubleDQN (eps_decay=2000) | 5000 (-1000 ckpt)  | 482 | Alessandro | [x] | [x] | 12min |
