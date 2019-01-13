@@ -5,8 +5,8 @@ The tasks that we consider (all have the dimension 30x30 pixel):
 * VisualObstaclePathing
 * VisualSimplePathing
 
-| Environments | Representation learner | Policy learner | Episodes | Average max score | Run by | Running | Done | Time
-|---|---|---|---|---|---|---|---|---|
-| Evasion | CerberusPixel (n_hidden=30) |  DoubleDQN (eps_decay=2000) | 1000  | 356 | Kevin | [x] | [x] | 5min |
-|  Evasion | Flatten | DoubleDQN (eps_decay=2000) | 10000 | 448 | Kevin  | [x]  | [x] | 123min  |
+|ID| Environments | Representation learner | Policy learner | Episodes | Average max score | Run by | Running | Done | Time
+|---|---|---|---|---|---|---|---|---|---|
+|1| Evasion | CerberusPixel (n_hidden=30) |  DoubleDQN (eps_decay=2000) | 1000  | 356 | Kevin | [x] | [x] | 5min |
+|2|  Evasion | Flatten | DoubleDQN (eps_decay=2000) | 10000 | 448 | Kevin  | [x]  | [x] | 123min  |
 |   |   |   |   |   |   |   |   |   |
