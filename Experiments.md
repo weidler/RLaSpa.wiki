@@ -1,7 +1,9 @@
 Here we can plan experiments and gather their results.
 The tasks that we consider (all have the dimension 30x30 pixel):
-* Evasion   (Obstacle chance = 0.05)  (max Score 500)
-* Race      (Obstacle chance = 0.05)  (max Score 500)
+* Evasion   (Obstacle chance = 0.05)  (max Score 5000)
+* Race      (Obstacle chance = 0.05)  (max Score 5000)
+* Tunnel (max Score 5000)
+* EvasionWalls (Obstacle chance = 0.02) (max Score 5000)
 * VisualObstaclePathing
 * VisualSimplePathing
 
@@ -14,3 +16,4 @@ The tasks that we consider (all have the dimension 30x30 pixel):
 |5| Evasion | Flatten |  DoubleDQN (eps_decay=2000) | 10000 (-5000 ckpt)  | 1160 | Alessandro | [x] | [x] | 19min |
 |6| Evasion | Flatten |  DoubleDQN (eps_decay=2000) | 15000 (-10000 ckpt)  | 502 | Alessandro | [x] | [x] | 28.9 min |
 |7| Evasion | VariationalAutoencoderPixel (n_hidden=30) |  DoubleDQN (eps_decay=2000) | 100000  | 482 | Alessandro | [x] | [x] | 8hrs |
+|8| Tunnel | Flatten | DoubleDQN (eps_decay=2000) | 10000 |  | Kevin | [x]  | [] |  |
