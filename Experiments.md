@@ -19,4 +19,4 @@ The tasks that we consider (all have the dimension 30x30 pixel):
 |8| Tunnel | Flatten | DoubleDQN (eps_decay=2000) | 10000 | 456 | Kevin | [x]  | [x] | 107min |
 |9| EvasionWalls | CerberusPixel (n_hidden=30) | DoubleDQN (eps_decay=10000) | 10000 | 462 | Kevin | [x]  | [x] | 74min |
 |10| Tunnel | CerberusPixel (n_hidden=30) | DoubleDQN (eps_decay=10000) | 10000 |  | Kevin | [x]  | [] |  |
-|11| Evasion | Flatten |  DoubleDQN (eps_decay=2000) | 40000 | ? | Alessandro | [x] | [o] | ~est4hrs |
+|11| Evasion | Flatten |  DoubleDQN (eps_decay=2000) | 40000 | 1231 | Alessandro | [x] | [x] | 3.25hrs |
