@@ -16,4 +16,4 @@ The tasks that we consider (all have the dimension 30x30 pixel):
 |5| Evasion | Flatten |  DoubleDQN (eps_decay=2000) | 10000 (-5000 ckpt)  | 1160 | Alessandro | [x] | [x] | 19min |
 |6| Evasion | Flatten |  DoubleDQN (eps_decay=2000) | 15000 (-10000 ckpt)  | 502 | Alessandro | [x] | [x] | 28.9 min |
 |7| Evasion | VariationalAutoencoderPixel (n_hidden=30) |  DoubleDQN (eps_decay=2000) | 100000  | 482 | Alessandro | [x] | [x] | 8hrs |
-|8| Tunnel | Flatten | DoubleDQN (eps_decay=2000) | 10000 |  | Kevin | [x]  | [] |  |
+|8| Tunnel | Flatten | DoubleDQN (eps_decay=2000) | 10000 | 456 | Kevin | [x]  | [x] | 107min |
