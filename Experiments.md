@@ -25,3 +25,4 @@ The tasks that we consider (all have the dimension 30x30 pixel):
 |14| EvasionWalls | Flatten |  DoubleDQN (eps_decay=15000) | 100000 | 583 | Alessandro | [x] | [x] | 8.3hrs |
 |15| Race | Flatten | DDQN (epsdecay=2000, lr=5.e-4) | 10000 | 541.5 | Tonio | [o] | [x] | 30.91min |
 |16| Tunnel | Flatten | DeepQNetwork | 50000 | 581 | Tonio | [x] | [x] | 105 |
+|17| EvasionWalls | Flatten | DoubleDeepQNetwork | 50000 | ? | Danni | [x] | [] | ? |
