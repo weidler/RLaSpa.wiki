@@ -25,4 +25,4 @@ The tasks that we consider (all have the dimension 30x30 pixel):
 |14| EvasionWalls | Flatten |  DoubleDQN (eps_decay=15000) | 100000 | ? | Alessandro | [x] | [o] | ?? |
 |15| Race | Flatten | DDQN (epsdecay=2000, lr=5.e-4) | 10000 | 541.5 | Tonio | [o] | [x] | 30.91min |
 |16| EvasionWalls | Flatten |  PrioritizedDoubleDeepQNetwork, ExponentialSchedule(init_eps = 1.0, expomemory_eps = 0.8, min_eps = 0.01, eps_decay = 10000) | 10000 | 483.0 | Danni | [x] | [x] | 44.94 min |
-|16| EvasionWalls | Flatten |  PrioritizedDoubleDeepQNetwork (lr=0.01, 32 hidden layer, tanh), ExponentialSchedule(init_eps = 1.0, expomemory_eps = 0.8, min_eps = 0.1, eps_decay = 10000) | 10000 | 445.0 | Danni | [x] | [x] | 44.98 min |
+|17| EvasionWalls | Flatten |  PrioritizedDoubleDeepQNetwork (lr=0.01, 32 hidden layer, tanh), ExponentialSchedule(init_eps = 1.0, expomemory_eps = 0.8, min_eps = 0.1, eps_decay = 10000) | 10000 | 445.0 | Danni | [x] | [x] | 44.98 min |
