@@ -19,7 +19,7 @@ eps_decay = 20000
 |Policy-learner|Score|Training-time (Note: not on same machine)
 |---|---|---|
 |DDQN|  |  |
-|PrioDDQN|  |  |
+|PrioDDQN| 199.1 | 63min |
 
 # Final Experiments:
 
