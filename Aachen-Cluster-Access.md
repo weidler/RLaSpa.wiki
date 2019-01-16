@@ -42,3 +42,5 @@ General info about job submission [here](https://doc.itc.rwth-aachen.de/display/
 Monitor jobs with: `bjobs`
 
 Kill a job with: `bkill [job_ID]`
+
+Retrieve files by `scp -p ssh /home/user/data hn217262@cluster-copy.rz.rwth-aachen.de:~/`
