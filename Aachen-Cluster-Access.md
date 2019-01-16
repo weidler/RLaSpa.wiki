@@ -13,8 +13,14 @@ More info [here](https://doc.itc.rwth-aachen.de/display/CC/Login+via+ssh)
 ## Update Repo
 `cd RLaSpa` and `git pull`
 
-## Submit Jobs
-General info [here](https://doc.itc.rwth-aachen.de/display/CC/Submitting+a+job#Submittingajob-JobSubmission)
+### First test on the `login-g` node
+First let the job run for a few minutes on the login node.
+`ssh login-g`
+
+This can be done be directly executing the bash script `./run_job.sh tunnel`.
+
+### Submit to Production Node
+`ssh cluster`
 
 Submit a job with: `bsub -P um_dke -M 2056 -W 00:03 -o job_output.tunnel -J tunnel -gpu - "run_job.sh tunnel"`
 * `-P` : specifies that this project is affiliated with DKE
@@ -30,17 +36,7 @@ After submitting, there is the following output:
 
 > Job <ID> is submitted to queue <ih>.
 
-### Job Script
-See `/scripts` folder for the job scripts.
-
-Important is the section `#BSUB -W 00:03` to control the max running time of the job.
-
-### Test on the `login-g` node
-First let the job run for 5 minutes on the login node.
-`ssh login-g`
-
-### Submit to Production Node
-`ssh cluster`
+General info [here](https://doc.itc.rwth-aachen.de/display/CC/Submitting+a+job#Submittingajob-JobSubmission)
 
 ## After Submitting Jobs
 Monitor jobs with: `bjobs`
