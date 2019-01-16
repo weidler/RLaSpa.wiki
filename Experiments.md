@@ -27,3 +27,4 @@ The tasks that we consider (all have the dimension 30x30 pixel):
 |16| Tunnel | Flatten | DeepQNetwork | 50000 | 581 | Tonio | [x] | [x] | 105 |
 |17| EvasionWalls | Flatten | DoubleDeepQNetwork | 50000 | 779.0 | Danni | [x] | [x] | 464.34  |
 |18| Tunnel | ConvolutionalPixel | DoubleDeepQNetwork | 100000 | 196.8 | Alessandro | [x] | [x] | 269min |
+|19| Tunnel | JanusPixel (n_hidden=30) | DoubleDQN (eps_decay=10000, FullBackprop) | 10000 |  | Kevin | [x]  | [] |  |
