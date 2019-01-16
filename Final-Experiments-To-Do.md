@@ -32,7 +32,7 @@ I also ran experiments with CartPole using all three architectures and 10.000 Ep
 
 # Final Experiments:
 
-Policy-learners: (DDQN), PrioDDQN, PrioDuelingDQN
+Policy-learners: DDQN, PrioDDQN
 
 Representation-learners: ConvolutionalJanusAE, ConvolutionalCerberusAE, ConvolutionalVariationalAE
 
