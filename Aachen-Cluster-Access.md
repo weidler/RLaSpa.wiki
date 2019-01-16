@@ -25,7 +25,7 @@ This can be done be directly executing the bash script `./run_job.sh tunnel`.
 Submit a job with: `bsub -P um_dke -M 2056 -W 00:03 -o job_output.tunnel -J tunnel -gpu - "run_job.sh tunnel"`
 * `-P` : specifies that this project is affiliated with DKE
 * `-M` : requested amount of memory in MB
-* `-W` : maximum running time, e.g. 90 minutes is 01:30
+* `-W` : maximum running time in [hour:]minute, e.g. 90 minutes is 01:30
 * `-o` : output file of the running the job, it is created after the job finishes and includes a summary of the job that was run (start time, used resources, etc.), and all console outputs.
 * `-J` : job name, better name it with experiment setup
 * `-gpu -`: request a GPU machine. When only requesting CPU, remove this argument.
