@@ -44,7 +44,7 @@ Train for 1.000.000 Episodes
 
 n_hidden=32
 
-memory_delay = 10000
+memory_delay = 100000
 
 init_eps = 1.0
 
@@ -52,7 +52,7 @@ memory_eps = 0.8
 
 min_eps = 0.01
 
-eps_decay = 20000
+eps_decay = 40000000
 
 | ID | Policy-learner | Representation-learner | Task | Running | Done | Score 
 |---|---|---|---|---|---|---|
