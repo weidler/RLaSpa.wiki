@@ -26,7 +26,7 @@ I also ran experiments with CartPole using all three architectures and 10.000 Ep
 
 |Policy-learner|Score|Training-time»
 |---|---|---|
-|DDQN|  |  |
+|DDQN| 200 | 111.63min |
 |PrioDDQN| 114.6 | 72.93min |
 |PrioDuelingDQN| 56.9 | 27min (mostly due to the bad performance) |
 
