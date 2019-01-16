@@ -1,10 +1,35 @@
-Policy-learners: DDQN, PrioDDQN, PrioDuelingDQN
+# Pre-Experiment: 
+### Comparison of DDQN with PrioritizedDDQN
+If there are no significant differences in performance we will only use a DDQN with prioritized memory to reduce the number of total experiments to run.
+
+Task: Tunnel
+
+Representation-learner = Flatten
+### Parameters:
+memory_delay = 0
+
+init_eps = 1.0
+
+memory_eps = 0.8
+
+min_eps = 0.01
+
+eps_decay = 20000
+
+|Policy-learner|Score|Training-time (Note: not on same machine)
+|---|---|---|
+|DDQN|  |  |
+|PrioDDQN|  |  |
+
+# Final Experiments:
+
+Policy-learners: (DDQN), PrioDDQN, PrioDuelingDQN
 
 Representation-learners: ConvolutionalJanusAE, ConvolutionalCerberusAE, ConvolutionalVariationalAE
 
 Tasks: (Tunnel, Evasion, EvasionWalls), Tunnel, (4 Pathing-tasks)
 
-Parameters:
+### Parameters:
 
 Train for 1.000.000 Episodes
 
@@ -18,7 +43,7 @@ memory_eps = 0.8
 
 min_eps = 0.01
 
-eps_decay = 10000
+eps_decay = 20000
 
 | ID | Policy-learner | Representation-learner | Task | Running | Done | Score 
 |---|---|---|---|---|---|---|
