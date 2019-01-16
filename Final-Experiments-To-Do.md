@@ -58,10 +58,10 @@ eps_decay = 20000
 |---|---|---|---|---|---|---|
 | 1  | DDQN       | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
 | 2  | DDQN       | ConvJanus    | Tunnel                          | [] | [] |  |
-| 3  | DDQN       | ConvJanus    | (4 Pathing)                     | [] | [] |  |
-| 4  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
-| 5  | DDQN       | ConvCerberus | Tunnel                          | [] | [] |  |
-| 6  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |
-| 7  | DDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
-| 8  | DDQN       | ConvVAE      | Tunnel                          | [] | [] |  |
+| 3  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
+| 4  | DDQN       | ConvCerberus | Tunnel                          | [] | [] |  |
+| 5  | DDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
+| 6  | DDQN       | ConvVAE      | Tunnel                          | [] | [] |  |
+| 7  | DDQN       | ConvJanus    | (4 Pathing)                     | [] | [] |  |
+| 8  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |
 | 9  | DDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |
