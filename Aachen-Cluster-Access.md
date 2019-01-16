@@ -16,7 +16,14 @@ More info [here](https://doc.itc.rwth-aachen.de/display/CC/Login+via+ssh)
 ## Submit Jobs
 General info [here](https://doc.itc.rwth-aachen.de/display/CC/Submitting+a+job#Submittingajob-JobSubmission)
 
-Submit a job with: `bsub < PATH_TO_JOB_SCRIPT`
+Submit a job with: `bsub -P um_dke -M 2056 -W 00:03 -o job_output.tunnel -J tunnel -gpu - "run_job.sh tunnel"`
+* `-P` : specifies that this project is affiliated with DKE
+* `-M` : requested amount of memory in MB
+* `-W` : maximum running time, e.g. 90 minutes is 01:30
+* `-o` : output file of the running the job, it will include 
+* `-J` : job name, better name it with experiment setup
+* `-gpu`: request a GPU machine
+* `"run_job.sh arg"`: the bash script to be run, and the parameter fed to it. Script `src/learning/experiment_arg.py` will be run.
 
 After submitting, there is the following output:
 > Info: Usergroup set to "p_um_dke" due to given project name "um_dke".
