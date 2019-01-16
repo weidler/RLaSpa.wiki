@@ -68,12 +68,3 @@ eps_decay = 20000
 | 10 | PrioDDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
 | 11 | PrioDDQN       | ConvVAE      | Tunnel                          | [] | [] |  |
 | 12 | PrioDDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |
-| 13 | PrioDuelingDQN | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
-| 14 | PrioDuelingDQN | ConvJanus    | Tunnel                          | [] | [] |  |
-| 15 | PrioDuelingDQN | ConvJanus    | (4 Pathing)                     | [] | [] |  |
-| 16 | PrioDuelingDQN | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
-| 17 | PrioDuelingDQN | ConvCerberus | Tunnel                          | [] | [] |  |
-| 18 | PrioDuelingDQN | ConvCerberus | (4 Pathing)                     | [] | [] |  |
-| 19 | PrioDuelingDQN | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
-| 20 | PrioDuelingDQN | ConvVAE      | Tunnel                          | [] | [] |  |
-| 21 | PrioDuelingDQN | ConvVAE      | (4 Pathing)                     | [] | [] |  |
