@@ -32,7 +32,7 @@ I also ran experiments with CartPole using all three architectures and 10.000 Ep
 
 # Final Experiments:
 
-Policy-learners: DDQN, PrioDDQN
+Policy-learners: DDQN
 
 Representation-learners: ConvolutionalJanusAE, ConvolutionalCerberusAE, ConvolutionalVariationalAE
 
@@ -56,15 +56,12 @@ eps_decay = 20000
 
 | ID | Policy-learner | Representation-learner | Task | Running | Done | Score 
 |---|---|---|---|---|---|---|
-| 1  | DDQN           | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
-| 2  | DDQN           | ConvCerberus | Tunnel                          | [] | [] |  |
-| 3  | DDQN           | ConvCerberus | (4 Pathing)                     | [] | [] |  |
-| 4  | PrioDDQN       | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
-| 5  | PrioDDQN       | ConvJanus    | Tunnel                          | [] | [] |  |
-| 6  | PrioDDQN       | ConvJanus    | (4 Pathing)                     | [] | [] |  |
-| 7  | PrioDDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
-| 8  | PrioDDQN       | ConvCerberus | Tunnel                          | [] | [] |  |
-| 9  | PrioDDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |
-| 10 | PrioDDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
-| 11 | PrioDDQN       | ConvVAE      | Tunnel                          | [] | [] |  |
-| 12 | PrioDDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |
+| 1  | DDQN       | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
+| 2  | DDQN       | ConvJanus    | Tunnel                          | [] | [] |  |
+| 3  | DDQN       | ConvJanus    | (4 Pathing)                     | [] | [] |  |
+| 4  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
+| 5  | DDQN       | ConvCerberus | Tunnel                          | [] | [] |  |
+| 6  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |
+| 7  | DDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |
+| 8  | DDQN       | ConvVAE      | Tunnel                          | [] | [] |  |
+| 9  | DDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |
