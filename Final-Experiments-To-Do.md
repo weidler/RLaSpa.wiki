@@ -21,6 +21,15 @@ eps_decay = 20000
 |DDQN|  |  |
 |PrioDDQN| 199.1 | 63min |
 
+I also ran experiments with CartPole using all three architectures and 10.000 Episodes.
+
+
+|Policy-learner|Score|Training-time»
+|---|---|---|
+|DDQN|  |  |
+|PrioDDQN| 114.6 | 72.93min |
+|PrioDuelingDQN| 56.9 | 27min (mostly due to the bad performance) |
+
 # Final Experiments:
 
 Policy-learners: (DDQN), PrioDDQN, PrioDuelingDQN
