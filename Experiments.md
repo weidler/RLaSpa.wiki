@@ -26,4 +26,4 @@ The tasks that we consider (all have the dimension 30x30 pixel):
 |15| Race | Flatten | DDQN (epsdecay=2000, lr=5.e-4) | 10000 | 541.5 | Tonio | [o] | [x] | 30.91min |
 |16| Tunnel | Flatten | DeepQNetwork | 50000 | 581 | Tonio | [x] | [x] | 105 |
 |17| EvasionWalls | Flatten | DoubleDeepQNetwork | 50000 | 779.0 | Danni | [x] | [x] | 464.34  |
-|18| Tunnel | ConvolutionalPixel | DoubleDeepQNetwork | 100000 | ? | Alessandro | [x] | [o] | ? |
+|18| Tunnel | ConvolutionalPixel | DoubleDeepQNetwork | 100000 | 196.8 | Alessandro | [x] | [x] | 269min |
