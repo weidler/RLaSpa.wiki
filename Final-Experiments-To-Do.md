@@ -56,7 +56,7 @@ eps_decay = 40000000
 
 | ID | Policy-learner | Representation-learner | Task | Running | Done | Score | On Colab | Queueing in cluster |
 |---|---|---|---|---|---|---|---|---|
-| 1  | DDQN       | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |  | 2|
+| 1  | DDQN       | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Danni | 2|
 | 2  | DDQN       | ConvJanus    | Tunnel                          | [] | [] |  | Kevin |
 | 3  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Adrian |
 | 4  | DDQN       | ConvCerberus | Tunnel                          | [] | [] |  | Tonio |
