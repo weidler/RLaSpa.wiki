@@ -56,12 +56,12 @@ eps_decay = 40000000
 
 | ID | Policy-learner | Representation-learner | Task | Running | Done | Score | On Colab | Queueing in cluster |
 |---|---|---|---|---|---|---|---|---|
-| 1  | DDQN       | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |  | yes |
+| 1  | DDQN       | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |  | 2|
 | 2  | DDQN       | ConvJanus    | Tunnel                          | [] | [] |  | Kevin |
 | 3  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Adrian |
 | 4  | DDQN       | ConvCerberus | Tunnel                          | [] | [] |  | Tonio |
-| 5  | DDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |  |
-| 6  | DDQN       | ConvVAE      | Tunnel                          | [] | [] |  |  |
-| 7  | DDQN       | ConvJanus    | (4 Pathing)                     | [] | [] |  |  | yes |
-| 8  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |  | yes |
-| 9  | DDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |  | yes |
+| 5  | DDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |  | 1 |
+| 6  | DDQN       | ConvVAE      | Tunnel                          | [] | [] |  |  |   |
+| 7  | DDQN       | ConvJanus    | (4 Pathing)                     | [] | [] |  |  | 3 |
+| 8  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |  | 4|
+| 9  | DDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |  | 5 |
