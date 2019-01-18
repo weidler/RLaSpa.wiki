@@ -61,7 +61,7 @@ eps_decay = 40000000
 | 3  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Adrian |
 | 4  | DDQN       | ConvCerberus | Tunnel                          | [] | [] |  | Tonio |
 | 5  | DDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  |  | 1 |
-| 6  | DDQN       | ConvVAE      | Tunnel                          | [] | [] |  |  |   |
+| 6  | DDQN       | ConvVAE      | Tunnel                          | [] | [] |  |  | Alessandro  |
 | 7  | DDQN       | ConvJanus    | (4 Pathing)                     | [] | [] |  |  | 2 |
 | 8  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |  | 3 |
 | 9  | DDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |  | 4 |
