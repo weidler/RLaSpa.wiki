@@ -58,9 +58,9 @@ eps_decay = 40000000
 |---|---|---|---|---|---|---|---|---|
 | 1  | DDQN       | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Danni(Local) | |
 | 2  | DDQN       | ConvJanus    | Tunnel                          | [] | [] |  | Kevin |
-| 3  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Adrian |
+| 3  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Adrian| 5 |
 | 4  | DDQN       | ConvCerberus | Tunnel                          | [] | [] |  | Tonio |
-| 5  | DDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Danni | 1 |
+| 5  | DDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Danni(Azure) | 1 |
 | 6  | DDQN       | ConvVAE      | Tunnel                          | [] | [] |  | Alessandro  |   |
 | 7  | DDQN       | ConvJanus    | (4 Pathing)                     | [] | [] |  |  | 2 |
 | 8  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |  | 3 |
