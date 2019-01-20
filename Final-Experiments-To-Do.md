@@ -56,12 +56,12 @@ eps_decay = 40000000
 
 | ID | Policy-learner | Representation-learner | Task | Running | Done | Score | On Colab | Actively running on Cluster | Progress |
 |---|---|---|---|---|---|---|---|---|---|
-| 1  | DDQN       | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Danni(Local) | | 270K as of 11.00 Sun. |
-| 2  | DDQN       | ConvJanus    | Tunnel                          | [] | [] |  | Kevin | | |
-| 3  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Adrian| till ~19.40 Sun. | 180K as of 11.00 Sun. |
+| 1  | DDQN       | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [x] | [] |  | Danni(Local) | | 270K as of 11.00 Sun. |
+| 2  | DDQN       | ConvJanus    | Tunnel                          | [x] | [] |  | Kevin | | 330k as of 13.00 Sun |
+| 3  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [x] | [] |  | Adrian| till ~19.40 Sun. | 180K as of 11.00 Sun. |
 | 4  | DDQN       | ConvCerberus | Tunnel                          | [] | [] |  | Tonio | | |
-| 5  | DDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Danni(Azure) |  | 270K as of 11.00 Sun.|
+| 5  | DDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [x] | [] |  | Danni(Azure) |  | 270K as of 11.00 Sun.|
 | 6  | DDQN       | ConvVAE      | Tunnel                          | [] | [] |  | Alessandro  |   | |
-| 7  | DDQN       | ConvJanus    | (4 Pathing)                     | [] | [] |  |  | till ~ 10.30 Mon. | 10K as of 11.00 Sun.|
+| 7  | DDQN       | ConvJanus    | (4 Pathing)                     | [x] | [] |  |  | till ~ 10.30 Mon. | 10K as of 11.00 Sun.|
 | 8  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |  | queuing | |
 | 9  | DDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |  |   | |
