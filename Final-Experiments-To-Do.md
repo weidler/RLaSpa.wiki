@@ -54,14 +54,14 @@ min_eps = 0.01
 
 eps_decay = 40000000
 
-| ID | Policy-learner | Representation-learner | Task | Running | Done | Score | On Colab | Queuing in cluster |
+| ID | Policy-learner | Representation-learner | Task | Running | Done | Score | On Colab | Actively running on Cluster |
 |---|---|---|---|---|---|---|---|---|
 | 1  | DDQN       | ConvJanus    | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Danni(Local) | |
 | 2  | DDQN       | ConvJanus    | Tunnel                          | [] | [] |  | Kevin |
-| 3  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Adrian| 4 |
+| 3  | DDQN       | ConvCerberus | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Adrian| till ~19.40 Sunday |
 | 4  | DDQN       | ConvCerberus | Tunnel                          | [] | [] |  | Tonio |
 | 5  | DDQN       | ConvVAE      | (Tunnel, Evasion, EvasionWalls) | [] | [] |  | Danni(Azure) |  |
 | 6  | DDQN       | ConvVAE      | Tunnel                          | [] | [] |  | Alessandro  |   |
-| 7  | DDQN       | ConvJanus    | (4 Pathing)                     | [] | [] |  |  | 1 |
-| 8  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |  | 2 |
-| 9  | DDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |  | 3 |
+| 7  | DDQN       | ConvJanus    | (4 Pathing)                     | [] | [] |  |  | till ~ 10.30 Monday |
+| 8  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |  | queuing |
+| 9  | DDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |  |   |
