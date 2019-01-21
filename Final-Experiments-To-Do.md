@@ -66,3 +66,11 @@ eps_decay = 40000000
 | 8  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |  | queuing | |
 | 9  | DDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |  |   | |
 | 10 | DDQN       | ConvVAE      | (Scrollers) only update DDQN  | [] | [] |  |  |   | |
+
+
+### Additional Experiments to show in the Report
+
+- representation module performance on its own
+    - single task
+    - multi task
+- DDQN performance on its own
