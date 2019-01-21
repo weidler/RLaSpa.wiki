@@ -65,3 +65,4 @@ eps_decay = 40000000
 | 7  | DDQN       | ConvJanus    | (4 Pathing)                     | [x] | [] |  |  | till ~ 10.30 Mon. | 23K as of 18.00 Sun.|
 | 8  | DDQN       | ConvCerberus | (4 Pathing)                     | [] | [] |  |  | queuing | |
 | 9  | DDQN       | ConvVAE      | (4 Pathing)                     | [] | [] |  |  |   | |
+| 10 | DDQN       | ConvVAE      | (Scrollers) only update DDQN  | [] | [] |  |  |   | |
