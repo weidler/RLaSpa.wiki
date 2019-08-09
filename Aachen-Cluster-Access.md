@@ -1,3 +1,5 @@
+**Deprecation warning: Aachen cluster switched their queue management system from LSF to Slurm. Most likely these instructions below don't apply anymore.**
+
 ## Connect
 ### Connect to RWTH VPN
 Install Cisco anyconnect and connect to `vpn.rwth-aachen.de`
