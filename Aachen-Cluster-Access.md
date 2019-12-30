@@ -6,9 +6,8 @@ Install Cisco anyconnect and connect to `vpn.rwth-aachen.de`
 
 Choose group `webvpn-rwth`
 
-Username: `hn217262`
 ### SSH to cluster
-`ssh -l hn217262 cluster.rz.rwth-aachen.de`
+`ssh -l username cluster.rz.rwth-aachen.de`
 
 More info [here](https://doc.itc.rwth-aachen.de/display/CC/Login+via+ssh)
 
@@ -45,4 +44,4 @@ Monitor jobs with: `bjobs`
 
 Kill a job with: `bkill [job_ID]`
 
-Retrieve files by `scp -p ssh /home/user/data hn217262@cluster-copy.rz.rwth-aachen.de:~/`
+Retrieve files by `scp -p ssh /home/user/data username@cluster-copy.rz.rwth-aachen.de:~/`
